@@ -1,0 +1,118 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    background-color: rgb(255, 255, 255);
+}
+ul{
+    list-style: none;
+    margin: 0;
+    padding: 20px;
+    background-color: rgb(255, 255, 255);
+    box-shadow: 0px 0.22px 0.24px 0px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-wrap: wrap-reverse;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    font-size: 16px;
+    color:#5a5a5a;
+}
+.logo {
+    height: 96px;
+    border-radius: 50%;
+    margin-right: 220px;
+    margin-left: 60px;
+}
+.userName{
+    margin-left: 220px;
+    margin-right:100px;
+    background-color: rgba(0, 157, 255, 0.299);
+    width: 94px;
+    height: 56px;
+    padding: 50px, 50px;
+    border-radius: 15%;
+    color: rgb(0, 204, 255);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+
+}
+.container {
+    margin-top: 40px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    height: 100vh;
+
+}
+.adImage{
+    height: 420px;
+    margin-right: 194px;
+}
+.right{
+    flex-basis: 50%;
+    display: flex;
+
+}
+.left {
+    margin-top: 40px;
+    margin-left: 100px;
+    display: flex;
+    align-items: left;
+    flex-direction: column;
+}
+h1 {
+    color:#5a5a5a;
+    font-size: 3rem;
+}
+.blue {
+    color: rgb(0, 204, 255);
+}
+.p1 {
+    color: #909090;
+}
+.p2 {
+    background-color: rgb(0, 204, 255);
+    color: #fff;
+    margin-top: 30px;
+    height: 55px;
+    width: 155px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0px 20px;
+    border-radius: 10px;
+    transition: 0.5s;
+    
+}
+.liItem{
+    transition: 0.5s;
+}
+.liItem:hover {
+    color:#fff;
+    background-color: rgb(0, 204, 255);
+     width: 94px;
+    height: 56px;
+    padding: 50px, 50px;
+    border-radius: 15%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transform: translatey(-5px);
+}
+.p2:hover {
+     background-color: rgba(0, 157, 255, 0.299);
+    color: rgb(0, 204, 255);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transform: translatey(-5px);
+
+}
